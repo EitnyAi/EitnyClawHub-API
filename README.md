@@ -1,19 +1,19 @@
-<img src="https://github.com/AtomicBot-ai/.github/raw/main/assets/clawhub-API.png" width="80" alt="Atomic" />
+<img src="assets/logo.svg" alt="Eitny ClawHub API logo" width="112">
 
-# ClawHub Layer API
+# Eitny ClawHub API
+
+> A fork of [clawhub-layer-api](https://github.com/AtomicBot-ai/clawhub-layer-api), renamed and adapted for Eitny. The authors' copyright and licence stay as they are;
+> the clawhub-layer-api team does not support this version.
 
 The complete REST API for [ClawHub](https://clawhub.com) — 36,000+ skills with full data the official API doesn't expose.
 
-<a href="https://github.com/AtomicBot-ai/clawhub-layer-api/stargazers"><img src="https://img.shields.io/github/stars/AtomicBot-ai/clawhub-layer-api?style=flat&logo=github&label=Stars&color=f5c542" alt="Stars" /></a>&nbsp;
-<a href="https://github.com/AtomicBot-ai/clawhub-layer-api/network/members"><img src="https://img.shields.io/github/forks/AtomicBot-ai/clawhub-layer-api?style=flat&logo=github&label=Forks&color=4ac1f2" alt="Forks" /></a>&nbsp;
-<a href="https://github.com/AtomicBot-ai/clawhub-layer-api/commits/main"><img src="https://img.shields.io/github/last-commit/AtomicBot-ai/clawhub-layer-api?style=flat&label=Last%20Commit&color=blueviolet" alt="Last Commit" /></a>&nbsp;
+<a href="https://github.com/EitnyAi/EitnyClawHub-API/stargazers"><img src="https://img.shields.io/github/stars/EitnyAi/EitnyClawHub-API?style=flat&logo=github&label=Stars&color=f5c542" alt="Stars" /></a>&nbsp;
+<a href="https://github.com/EitnyAi/EitnyClawHub-API/network/members"><img src="https://img.shields.io/github/forks/EitnyAi/EitnyClawHub-API?style=flat&logo=github&label=Forks&color=4ac1f2" alt="Forks" /></a>&nbsp;
+<a href="https://github.com/EitnyAi/EitnyClawHub-API/commits/main"><img src="https://img.shields.io/github/last-commit/EitnyAi/EitnyClawHub-API?style=flat&label=Last%20Commit&color=blueviolet" alt="Last Commit" /></a>&nbsp;
 <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" alt="NestJS" />&nbsp;
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />&nbsp;
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
 
-<a href="https://clawhub.atomicbot.ai/docs"><img src="https://img.shields.io/badge/Swagger-API_Docs-85ea2d?style=flat&logo=swagger&logoColor=white" alt="Swagger" /></a>&nbsp;
-<a href="https://clawhub.atomicbot.ai/docs-json"><img src="https://img.shields.io/badge/OpenAPI-JSON-6ba539?style=flat&logo=openapiinitiative&logoColor=white" alt="OpenAPI JSON" /></a>&nbsp;
-<a href="https://clawhub.atomicbot.ai"><img src="https://img.shields.io/badge/Live-clawhub.atomicbot.ai-blue?style=flat" alt="Live API" /></a>
 
 ---
 
@@ -22,16 +22,6 @@ The complete REST API for [ClawHub](https://clawhub.com) — 36,000+ skills with
 The official ClawHub API is limited — no full-text search, no security scan results, no file contents, no moderation data. To get the full picture you'd need to query their Convex database directly.
 
 **ClawHub Layer API** pulls the complete catalog from ClawHub's Convex DB, caches it in MongoDB, and serves it as a clean, fast REST API.
-
----
-
-### Try It Now
-
-**Live API** — [clawhub.atomicbot.ai](https://clawhub.atomicbot.ai/api/skills)
-
-**API Docs** - [swagger](https://clawhub.atomicbot.ai/docs)
-
-**OpenAPI Spec** — [clawhub.atomicbot.ai/docs-json](https://clawhub.atomicbot.ai/docs-json) — feed it to your coding agent to unleash full API access.
 
 ---
 
@@ -53,14 +43,12 @@ The official ClawHub API is limited — no full-text search, no security scan re
 ### Quick Start
 
 ```bash
-git clone https://github.com/AtomicBot-ai/clawhub-layer-api.git
-cd clawhub-layer-api
+git clone https://github.com/EitnyAi/EitnyClawHub-API.git
+cd EitnyClawHub-API
 docker compose -f docker-compose.prod.yml up -d
 ```
 
 API at `http://localhost:3000` · Swagger at `http://localhost:3000/docs`
-
-Or use the public instance: **[clawhub.atomicbot.ai/docs](https://clawhub.atomicbot.ai/docs)**
 
 Trigger initial sync:
 
@@ -179,5 +167,5 @@ ISC
 ---
 
 <p align="center">
-  <sub>© 2026 Atomic Bot · Built with ❤️ · <a href="https://atomicbot.ai">atomicbot.ai</a></sub>
+  <sub>Original © 2026 Atomic Bot</sub>
 </p>
